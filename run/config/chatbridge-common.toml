@@ -1,0 +1,29 @@
+
+["Discord Webhooks"]
+	#Webhook for chat messages
+	chatWebhook = "https://discord.com/api/webhooks/1415341467358068767/Afm1uDfWf7pyO7u0-r1h6la5YYriQWi071qQfXHUSwRCqbkiV542ccMZ5gyFli9ZraTb"
+	#Webhook for player command messages
+	commandWebhook = "https://discord.com/api/webhooks/1415341467358068767/Afm1uDfWf7pyO7u0-r1h6la5YYriQWi071qQfXHUSwRCqbkiV542ccMZ5gyFli9ZraTb"
+	#Webhook for console messages
+	consoleWebhook = "https://discord.com/api/webhooks/1415341467358068767/Afm1uDfWf7pyO7u0-r1h6la5YYriQWi071qQfXHUSwRCqbkiV542ccMZ5gyFli9ZraTb"
+	#Webhook for death messages
+	deathWebhook = "https://discord.com/api/webhooks/1415341467358068767/Afm1uDfWf7pyO7u0-r1h6la5YYriQWi071qQfXHUSwRCqbkiV542ccMZ5gyFli9ZraTb"
+	#Webhook for join messages
+	joinWebhook = "https://discord.com/api/webhooks/1415341467358068767/Afm1uDfWf7pyO7u0-r1h6la5YYriQWi071qQfXHUSwRCqbkiV542ccMZ5gyFli9ZraTb"
+	#Webhook for quit messages
+	quitWebhook = "https://discord.com/api/webhooks/1415341467358068767/Afm1uDfWf7pyO7u0-r1h6la5YYriQWi071qQfXHUSwRCqbkiV542ccMZ5gyFli9ZraTb"
+
+["Message Formats"]
+	#Format for chat messages. Variables: %player%, %message%
+	chatFormat = "**%player%:** %message%"
+	#Format for join messages. Variables: %player%
+	joinFormat = "✅ **%player%** has joined the server!"
+	#Format for quit messages. Variables: %player%
+	quitFormat = "❌ **%player%** has left the server!"
+	#Format for console messages. Variables: %message%
+	consoleFormat = "🖥️ [Console]: %message%"
+	#Format for command messages. Variables: %player%, %message%
+	commandFormat = "⌨️ [Command] **%player%**: %message%"
+	#Format for death messages. Variables: %player%, %message%
+	deathFormat = "💀 %message%"
+
